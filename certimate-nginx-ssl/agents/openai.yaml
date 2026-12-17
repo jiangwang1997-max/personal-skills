@@ -1,0 +1,4 @@
+interface:
+  display_name: "Certimate 自动证书管理"
+  short_description: "在 Nginx 上部署、巡检和排查自动续签的 HTTPS 证书"
+  default_prompt: "使用 $certimate-nginx-ssl 只读检查指定站点的线上证书、HTTPS 跳转和自动续签状态。"

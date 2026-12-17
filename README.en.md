@@ -6,7 +6,11 @@ This repository collects the skills I write for everyday tasks. Each skill has i
 
 ## Skill catalog
 
-No skills have been added yet.
+### [certimate-nginx-ssl](./certimate-nginx-ssl/SKILL.md)
+
+Use Certimate and Let's Encrypt to issue, deploy, and automatically renew HTTPS certificates for Nginx on Linux. Use it when enabling HTTPS, adding a domain, or diagnosing why a site still serves its old certificate after renewal.
+
+> Use `$certimate-nginx-ssl` to check the certificate expiry date, HTTP redirects, and renewal schedule for example.com without changing the server.
 
 ## How to use a skill
 
