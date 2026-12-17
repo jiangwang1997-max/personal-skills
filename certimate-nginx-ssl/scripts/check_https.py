@@ -64,7 +64,8 @@ def tls_check(host, warn_days):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('domains', type=domain, nargs='+')
-    parser.add_argument('--warn-days', type=int, default=20)
+    parser.add_argument('--warn-days', type=int, default=3,
+                        help='Warn when at most this many days remain (default: %(default)s).')
     parser.add_argument('--redirect', type=int, choices=[301, 302, 307, 308], nargs='+', default=[308])
     parser.add_argument('--tls-only', action='store_true')
     args = parser.parse_args()
